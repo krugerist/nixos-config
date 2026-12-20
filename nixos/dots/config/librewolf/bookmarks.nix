@@ -16,7 +16,7 @@
   }
   {
     "Title" = "";
-    "URL" = "https://discord.com/app"; # "Root of all evil" ~glockfatherdraco
+    "URL" = "https://discord.com/app"; # "Root of all evil" ~encorekruger
     "Placement" = "toolbar";
   }
   {

@@ -12,6 +12,7 @@
     rustc
     cargo
     clippy
+    bun
 
     # game
     godot-mono

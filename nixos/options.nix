@@ -9,13 +9,13 @@ in {
     system = {
       users = mkOption {
         type = types.listOf types.str;
-        example = ["gfd"];
+        example = ["kg"];
         description = "The people who live here";
       };
 
       admin = mkOption {
         type = types.listOf types.str;
-        example = ["gfd"];
+        example = ["kg"];
         description = "Users allowed to fuck up eveything";
       };
 
@@ -40,20 +40,21 @@ in {
 
       dotfiles = mkOption {
         type = types.str;
-        example = "/home/gfd/nixos-config";
+        example = "/home/kg/nixos-config";
         description = "Path to this flake";
       };
 
       # opt-in per host
       bluetooth = mkToggle "Blueteeth";
-      gaming = mkToggle "Steam and other gaming apps";
-      printing = mkToggle "cups, for the printer that NEVER FUCKING WORKS";
+      gaming = mkToggle "Gayming";
+      printing = mkToggle "printer bs";
 
       librewolf = mkToggle "LibreWolf";
       discord = mkToggle "Discord unfortunately";
       pearDesktop = mkToggle "YouTube Music, but pear";
       mpv = mkToggle "mpv, because it just works";
       obs = mkToggle "OBS Studio";
+      gsr = mkToggle "GPU Screen Recorder";
       zed = mkToggle "Zeditor";
       quadra = mkToggle "Roblox, for MY KIDS ofc";
 
@@ -61,6 +62,7 @@ in {
 
       userPackages = mkOption {
         type = types.functionTo (types.listOf types.package);
+        default = _: [];
         example = lib.literalExpression "pkgs: [pkgs.xh]";
         description = "Extra packages per user";
       };
@@ -68,8 +70,7 @@ in {
 
     security = {
       firewall = mkToggle "nftables";
-      sshd = mkToggle "SSH agent";
-      gpg = mkToggle "GPG agent";
+      sshd = mkToggle "SSH server";
     };
 
     git = {

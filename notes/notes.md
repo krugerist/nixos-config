@@ -5,8 +5,8 @@ Fresh install from the NixOS installer ISO
 ```
 sudo nix --extra-experimental-features "nix-command flakes" run github:nix-community/disko/latest -- \
   --mode destroy,format,mount \
-  --flake 'github:glockfatherdraco/nixos-config#host' &&
-sudo nixos-install --flake 'github:glockfatherdraco/nixos-config#host'
+  --flake 'github:krugerist/nixos-config#host' &&
+sudo nixos-install --flake 'github:krugerist/nixos-config#host'
 ```
 
 # Re enrol keys into tpm

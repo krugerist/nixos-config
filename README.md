@@ -4,7 +4,7 @@
 
 <br />
 
-[![Last Commit](https://img.shields.io/github/last-commit/glockfatherdraco/nixos-config?style=flat-square)](https://github.com/glockfatherdraco/nixos-config/commits/main)
+[![Last Commit](https://img.shields.io/github/last-commit/krugerist/nixos-config?style=flat-square)](https://github.com/krugerist/nixos-config/commits/main)
 
 </div>
 
