@@ -31,8 +31,8 @@
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.home-manager.follows = "home-manager";
     };
-    pear-desktop = {
-      url = "github:h-banii/pear-desktop-nix";
+    kopuz = {
+      url = "github:temidaradev/kopuz";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     quadra = {
@@ -69,7 +69,6 @@
     # home manager modules
     homeManagerModules = with inputs; [
       nix-index-database.homeModules.default
-      pear-desktop.homeManagerModules.default
       nixcord.homeModules.nixcord
     ];
   in {

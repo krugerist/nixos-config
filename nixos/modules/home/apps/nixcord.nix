@@ -10,70 +10,43 @@ lib.isEnabled osConfig "discord" {
     # bye electron
     discord.phoenix = {
       enable = true;
-      clientMod = "equicord";
-      patch.enable = true;
+      clientMod = "sunbird";
     };
 
-    # current plugins are just placeholders until equicord devs add them :sob:
-    config.plugins.equicordPhoenix = {
+    # pluhins
+    config.plugins.sunbird = {
       # ui
-      addAttachments.enable = true;
-      betterActivities.enable = true;
-      betterFolders.enable = true;
-      betterForwards.enable = true;
-      betterGifPicker.enable = true;
-      betterMutualServers.enable = true;
-      betterPollDetails.enable = true;
-      betterRoleContext.enable = true;
-      betterRoleDot.enable = true;
-      betterSettings.enable = true;
-      betterUploadButton.enable = true;
-      betterYouTubeEmbeds.enable = true;
-      biggerStreamPreview.enable = true;
-      clearUrls.enable = true;
-      copyUserUrls.enable = true;
-      expressionManager.enable = true;
-      favoriteEmojiFirst.enable = true;
-      imageZoom.enable = true;
-      memberCount.enable = true;
-      mutualGroupDms.enable = true;
-      sendTimestamps.enable = true;
-      serverInfo.enable = true;
+      bigger-stream-preview.enable = true;
+      clear-urls.enable = true;
+      copy-user-urls.enable = true;
+      member-count.enable = true;
+      native-titlebar.enable = true;
+      send-timestamps.enable = true;
+      server-details.enable = true;
 
       # context
-      fullSearchContext.enable = true;
-      permissionsViewer.enable = true;
-      platformIndicators.enable = true;
-      reviewDb.enable = true;
+      permissions-viewer.enable = true;
+      platform-indicators.enable = true;
+      reviewdb.enable = true;
 
       # utils
-      alwaysTrust.enable = true;
-      crashHandler.enable = true;
-      directFileDownload.enable = true;
-      fakeNitro.enable = true;
-      newGuildSettings.enable = true;
-      noTypingAnimation.enable = true;
-      silentTyping.enable = true;
-      validReply.enable = true;
-      validUser.enable = true;
-
-      customIdle = {
-        enable = true;
-        idleTimeout = 0.0;
-      };
+      fakenitro.enable = true;
+      new-guild-settings.enable = true;
+      silent-typing.enable = true;
+      valid-user.enable = true;
 
       # notifications
-      betterSessions.enable = true;
-      relationshipNotifier = {
-        enable = true;
-        notices = true;
-      };
+      relationship-notifier.enable = true;
+
+      # cleanup
+      no-ads.enable = true;
+      no-animations.enable = true;
+      no-profile-themes.enable = true;
+      no-telemetry.enable = true;
 
       # voice
-      callTimer.enable = true;
-      disableCallIdle.enable = true;
-      voiceDownload.enable = true;
-      voiceMessages.enable = true;
+      call-timer.enable = true;
+      disable-call-idle.enable = true;
     };
   };
 }

@@ -9,7 +9,7 @@
 
     librewolf = true;
     discord = true;
-    pearDesktop = true;
+    kopuz = true;
     mpv = true;
     obs = true;
     gsr = true;
