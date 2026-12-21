@@ -10,7 +10,7 @@
   extensions = import (data + "/extensions.nix");
   search = import (data + "/search.nix");
 in
-  lib.isEnabled osConfig "librewolf" {
+  lib.mkIf osConfig.system.librewolf {
     programs.librewolf = {
       enable = true;
 

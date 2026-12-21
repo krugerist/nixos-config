@@ -48,16 +48,15 @@
     };
   };
 
-  outputs = inputs @ {nixpkgs, ...}: let
-    # config
+  outputs = {nixpkgs, ...} @ inputs: let
     system = "x86_64-linux";
     stateVersion = "26.11";
-    lib = nixpkgs.lib.extend (final: prev: import ./nixos/lib {lib = prev;});
+    lib = nixpkgs.lib;
+    hosts = builtins.attrNames (
+      lib.filterAttrs (_: type: type == "directory") (builtins.readDir ./nixos/hosts)
+    );
 
-    # hosts are folders :shocked:
-    hosts = lib.listDirs ./nixos/hosts;
-
-    # modules
+    # nixos modules
     nixosModules = with inputs; [
       chaotic.nixosModules.nyx-overlay
       disko.nixosModules.disko
@@ -71,18 +70,15 @@
       nix-index-database.homeModules.default
       nixcord.homeModules.nixcord
     ];
-  in {
-    # builders
-    nixosConfigurations = lib.genAttrs hosts (hostname: let
-      hostDir = ./nixos/hosts + "/${hostname}";
-    in
+
+    mkHost = hostname:
       lib.nixosSystem {
         specialArgs = {inherit lib stateVersion;};
         modules =
           nixosModules
           ++ [
             ./nixos/default.nix
-            hostDir
+            (./nixos/hosts + "/${hostname}")
             {
               nixpkgs.hostPlatform = system;
               networking.hostName = hostname;
@@ -95,8 +91,9 @@
               };
             }
           ];
-      });
-
+      };
+  in {
+    nixosConfigurations = lib.genAttrs hosts mkHost;
     formatter.${system} = nixpkgs.legacyPackages.${system}.alejandra;
   };
 }

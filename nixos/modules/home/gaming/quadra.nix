@@ -5,7 +5,7 @@
   pkgs,
   ...
 }:
-lib.isEnabled osConfig "quadra" {
+lib.mkIf osConfig.system.quadra {
   home.packages = [
     inputs.quadra.packages.${pkgs.stdenv.hostPlatform.system}.quadra
   ];

@@ -15,9 +15,6 @@
     gsr = true;
     zed = true;
 
-    bluetooth = true;
-    printing = true;
-
     userPackages = pkgs:
       with pkgs; [
         libreoffice
@@ -25,10 +22,7 @@
       ];
   };
 
-  security = {
-    firewall = true;
-    sshd = true;
-  };
+  security.firewall = true;
 
   git = {
     branch = "main";

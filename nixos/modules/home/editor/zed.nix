@@ -6,7 +6,7 @@
 }: let
   zedSettings = builtins.fromJSON (builtins.readFile ../../../dots/config/zed/settings.json);
 in
-  lib.isEnabled osConfig "zed" {
+  lib.mkIf osConfig.system.zed {
     programs.zed-editor = {
       enable = true;
       defaultEditor = true;

@@ -4,7 +4,7 @@
   pkgs,
   ...
 }:
-lib.isEnabled osConfig "mpv" {
+lib.mkIf osConfig.system.mpv {
   programs.mpv = {
     enable = true;
 

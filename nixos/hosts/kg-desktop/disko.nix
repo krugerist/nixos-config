@@ -1,4 +1,9 @@
-{lib, ...}: {
+{lib, ...}: let
+  subvolume = mountpoint: {
+    inherit mountpoint;
+    mountOptions = ["noatime" "compress=zstd" "discard=async"];
+  };
+in {
   fileSystems."/nix".neededForBoot = true;
 
   disko.devices.disk.main = {
@@ -34,10 +39,10 @@
               type = "btrfs";
               extraArgs = ["-f"];
               subvolumes = {
-                "/root" = lib.subvolume "/";
-                "/nix" = lib.subvolume "/nix";
-                "/home" = lib.subvolume "/home";
-                "/persist" = lib.subvolume "/persist";
+                "/root" = subvolume "/";
+                "/nix" = subvolume "/nix";
+                "/home" = subvolume "/home";
+                "/persist" = subvolume "/persist";
               };
             };
           };

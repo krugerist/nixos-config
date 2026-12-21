@@ -3,7 +3,14 @@
   lib,
   ...
 }: let
-  inherit (lib) mkOption mkToggle types;
+  inherit (lib) mkOption types;
+
+  mkToggle = description:
+    mkOption {
+      type = types.bool;
+      default = false;
+      inherit description;
+    };
 in {
   options = {
     system = {
@@ -45,10 +52,6 @@ in {
       };
 
       # opt-in per host
-      bluetooth = mkToggle "Blueteeth";
-      gaming = mkToggle "Gayming";
-      printing = mkToggle "printer bs";
-
       librewolf = mkToggle "LibreWolf";
       discord = mkToggle "Discord unfortunately";
       kopuz = mkToggle "Music player with local and streaming sources";
@@ -58,8 +61,6 @@ in {
       zed = mkToggle "Zeditor";
       quadra = mkToggle "Roblox, for MY KIDS ofc";
 
-      virtualization = mkToggle "Podman and libvirtd";
-
       userPackages = mkOption {
         type = types.functionTo (types.listOf types.package);
         default = _: [];
@@ -68,10 +69,7 @@ in {
       };
     };
 
-    security = {
-      firewall = mkToggle "nftables";
-      sshd = mkToggle "SSH server";
-    };
+    security.firewall = mkToggle "nftables";
 
     git = {
       username = mkOption {
@@ -108,10 +106,6 @@ in {
         assertion = builtins.elem name config.system.users;
         message = "system.admin contains `${name}', which is not listed in system.users.";
       })
-      config.system.admin
-      ++ lib.optional config.security.sshd {
-        assertion = config.git.key != "";
-        message = "security.sshd is enabled but git.key is empty, so sshd would start with no authorized keys.";
-      };
+      config.system.admin;
   };
 }

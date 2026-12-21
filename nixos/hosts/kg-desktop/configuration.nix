@@ -16,9 +16,6 @@
     zed = true;
     quadra = true;
 
-    gaming = true;
-    virtualization = true;
-
     userPackages = pkgs:
       with pkgs; [
         android-tools
@@ -30,10 +27,7 @@
       ];
   };
 
-  security = {
-    firewall = true;
-    sshd = true;
-  };
+  security.firewall = true;
 
   git = {
     branch = "main";

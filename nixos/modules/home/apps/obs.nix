@@ -4,7 +4,7 @@
   pkgs,
   ...
 }:
-lib.isEnabled osConfig "obs" {
+lib.mkIf osConfig.system.obs {
   programs.obs-studio = {
     enable = true;
 
