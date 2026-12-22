@@ -12,13 +12,14 @@
     };
   };
 
-  # see dns.nix
   services.resolved = {
     enable = true;
     settings.Resolve = {
       DNS = ["127.0.0.1"];
       Domains = ["~."];
       LLMNR = "false";
+      Cache = "no";
+      FallbackDNS = [];
     };
   };
 }

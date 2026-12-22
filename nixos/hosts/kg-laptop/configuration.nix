@@ -22,8 +22,6 @@
       ];
   };
 
-  security.firewall = true;
-
   git = {
     branch = "main";
     email = "161503241+krugerist@users.noreply.github.com";

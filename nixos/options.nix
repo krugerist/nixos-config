@@ -69,8 +69,6 @@ in {
       };
     };
 
-    security.firewall = mkToggle "nftables";
-
     git = {
       username = mkOption {
         type = types.str;
