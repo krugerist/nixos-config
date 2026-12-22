@@ -8,10 +8,7 @@
     dotfiles = "/home/kg/nixos-config";
 
     librewolf = true;
-    discord = true;
-    kopuz = true;
     mpv = true;
-    obs = true;
     gsr = true;
     zed = true;
   };
