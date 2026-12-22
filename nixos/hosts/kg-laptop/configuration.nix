@@ -14,12 +14,6 @@
     obs = true;
     gsr = true;
     zed = true;
-
-    userPackages = pkgs:
-      with pkgs; [
-        libreoffice
-        papers
-      ];
   };
 
   git = {
@@ -27,10 +21,5 @@
     email = "161503241+krugerist@users.noreply.github.com";
     key = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBcpyUZp7xVBVdMAF7CR71vaxpNSuQ9Xusgc8LXGFjIk";
     username = "krugerist";
-    hosts = [
-      "codeberg.org"
-      "github.com"
-      "gitlab.com"
-    ];
   };
 }

@@ -16,5 +16,9 @@
 
     # game
     godot-mono
+
+    # tools
+    opencode
+    android-tools
   ];
 }

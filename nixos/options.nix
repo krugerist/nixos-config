@@ -90,11 +90,6 @@ in {
         description = "Starting branch for new repos";
       };
 
-      hosts = mkOption {
-        type = types.listOf types.str;
-        example = ["github.com"];
-        description = "Hosts rewritten to ssh";
-      };
     };
   };
 

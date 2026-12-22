@@ -14,11 +14,6 @@ in {
         profile = profile "librewolf";
       };
 
-      discord = {
-        executable = lib.getExe pkgs.discord;
-        profile = profile "discord";
-      };
-
       mpv = {
         executable = lib.getExe pkgs.mpv;
         profile = profile "mpv";
@@ -32,6 +27,7 @@ in {
       steam = {
         executable = lib.getExe pkgs.steam;
         profile = profile "steam";
+        extraArgs = ["--ignore=private-etc"];
       };
 
       prismlauncher = {
