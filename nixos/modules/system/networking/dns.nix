@@ -84,12 +84,11 @@
                 "fe80::/10"
               ];
 
-              # slow tls upstreams get more time than the 5s default
-              timeout = 10;
+              timeout = 3;
 
-              # cache for an hour
+              # cache
               positive_max_ttl = 3600;
-              negative_max_ttl = 3600;
+              negative_max_ttl = 300;
             };
           };
         }

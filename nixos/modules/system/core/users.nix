@@ -6,8 +6,6 @@
 }: {
   programs.nushell.enable = true;
 
-  security.sudo.execWheelOnly = true;
-
   users.users = lib.genAttrs config.system.allUsers (username: {
     isNormalUser = true;
     description = username;

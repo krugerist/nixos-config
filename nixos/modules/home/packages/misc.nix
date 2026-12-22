@@ -4,7 +4,6 @@
     xh
     croc
     wget
-    whois
     yt-dlp
 
     # media

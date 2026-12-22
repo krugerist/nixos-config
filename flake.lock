@@ -11,11 +11,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797750123,
-        "narHash": "sha256-CXXhQt+zOZBQ/pEFyawvVya2dyaUQGfw6y7Gr0rwmnk=",
+        "lastModified": 1797865545,
+        "narHash": "sha256-KXbFfAkdui/gqypz3alYHw5+dDwehY00+tIn5sHQfms=",
         "owner": "chaotic-cx",
         "repo": "nyx",
-        "rev": "611deb678d88091ed5b2648c51636144043cbec6",
+        "rev": "3eb02cf7a326f316e2a3d6b427481a54f70dae53",
         "type": "github"
       },
       "original": {
@@ -131,11 +131,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797701612,
-        "narHash": "sha256-vsrt3LMW0FZYh1oYJD2IWq3IHsS3ec9Js1DhaBrWd3U=",
+        "lastModified": 1797920665,
+        "narHash": "sha256-yZuW6rHmTeupJsav/wrLQDd98EelpRHY67BN71h4G/A=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "3c830b3ed879d0919da958ec9f3e30ab54e736bc",
+        "rev": "69436795f4d77a0db0af50be012a19f746a44517",
         "type": "github"
       },
       "original": {
@@ -147,17 +147,15 @@
     "kopuz": {
       "inputs": {
         "crane": "crane",
-        "nixpkgs": [
-          "nixpkgs"
-        ],
+        "nixpkgs": "nixpkgs",
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1797775210,
-        "narHash": "sha256-IHAOaMIsvGzJc0t9C1Q7LupKT/NLgdL3MsMOBsUxALE=",
+        "lastModified": 1797940103,
+        "narHash": "sha256-c6rUd/VLAK5010SDaRphRg/yg08FX20KrrThSJZ6sGw=",
         "owner": "temidaradev",
         "repo": "kopuz",
-        "rev": "495fa0e5b80bd552a65b985cb7606c2d5298b8bb",
+        "rev": "9f5d3f0bea4735d50aa26ce34e2f5650ec9c4828",
         "type": "github"
       },
       "original": {
@@ -176,17 +174,60 @@
         "rust-overlay": "rust-overlay_2"
       },
       "locked": {
-        "lastModified": 1797774781,
-        "narHash": "sha256-NVM0Q9lDpRPsT+XrKWGMcDbxLaxtixefMrGPk6xVndc=",
+        "lastModified": 1797941103,
+        "narHash": "sha256-OW6qQDxK231vj4vWTdzjALpLb1+AJEDwI7y1heZjrD8=",
         "owner": "nix-community",
         "repo": "lanzaboote",
-        "rev": "0600f629bf7ab7443b78f9bef39060cc8de61ce5",
+        "rev": "1e73225196ceae53edff449505bbc29a762bf75e",
         "type": "github"
       },
       "original": {
         "owner": "nix-community",
         "repo": "lanzaboote",
         "type": "github"
+      }
+    },
+    "latest-release": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797898600,
+        "narHash": "sha256-FmW1nOwMItxjd17Mp/suiu0NKmiO6QlJ5aUZLwy1a0o=",
+        "owner": "QuadraHQ",
+        "repo": "quadra",
+        "rev": "f8e8d407125dd64ded74bf791e63c092bc3b595a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "QuadraHQ",
+        "ref": "v0.55.1",
+        "repo": "quadra",
+        "type": "github"
+      }
+    },
+    "latest-release-aarch64-linux": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797898723,
+        "narHash": "sha256-S3YG7LJl8M74jateupzV3XHikKcFatBlWl+KZwhSquM=",
+        "type": "tarball",
+        "url": "https://github.com/QuadraHQ/quadra/releases/download/v0.55.1/Quadra-v0.55.1-aarch64.tar.gz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://github.com/QuadraHQ/quadra/releases/download/v0.55.1/Quadra-v0.55.1-aarch64.tar.gz"
+      }
+    },
+    "latest-release-x86_64-linux": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797898710,
+        "narHash": "sha256-mSQAHbgUqKD47OdfrSFMp5DAb9lF5KdL2+joLTJ5FdA=",
+        "type": "tarball",
+        "url": "https://github.com/QuadraHQ/quadra/releases/download/v0.55.1/Quadra-v0.55.1-x86_64.tar.gz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://github.com/QuadraHQ/quadra/releases/download/v0.55.1/Quadra-v0.55.1-x86_64.tar.gz"
       }
     },
     "nix-darwin": {
@@ -245,11 +286,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1797768797,
-        "narHash": "sha256-mN+ohIgnsEM655Uo4afP/AskICpUpSTx05+k+i6hnxA=",
+        "lastModified": 1797920637,
+        "narHash": "sha256-4kri65ZgsX8Wp5iRnjYHznVjTUBKVBF+gogCP73jnDs=",
         "owner": "4evy",
         "repo": "nixcord",
-        "rev": "0f9955832533e93e2a883fa3154bfeb120ac5afd",
+        "rev": "f2e8f17b944720b4637243f47aa2aaf46a2041c8",
         "type": "github"
       },
       "original": {
@@ -260,18 +301,15 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797460341,
-        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-        "type": "github"
+        "lastModified": 1791179034,
+        "narHash": "sha256-C9upu7DiyqMGzdnVbapqVYx2QvBXubxyrhSKV3C+Ngo=",
+        "rev": "494ce7fd23ff6a5dff39e1fb11e9b6f2ac74bf25",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1085777.494ce7fd23ff/nixexprs.tar.xz"
       },
       "original": {
-        "owner": "NixOS",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
+        "type": "tarball",
+        "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz"
       }
     },
     "nixpkgs-ci": {
@@ -298,6 +336,22 @@
       "original": {
         "type": "tarball",
         "url": "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst"
+      }
+    },
+    "nixpkgs_2": {
+      "locked": {
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
       }
     },
     "pre-commit": {
@@ -340,16 +394,19 @@
     "quadra": {
       "inputs": {
         "flake-utils": "flake-utils",
+        "latest-release": "latest-release",
+        "latest-release-aarch64-linux": "latest-release-aarch64-linux",
+        "latest-release-x86_64-linux": "latest-release-x86_64-linux",
         "nixpkgs": [
           "nixpkgs"
         ]
       },
       "locked": {
-        "lastModified": 1797689996,
-        "narHash": "sha256-Sb9Yij6qocDx0DOGAWuyEdDW0uW/dfbwSRTX1PGRA5A=",
+        "lastModified": 1797898961,
+        "narHash": "sha256-hYgtLURGfTKaS1wxhYiebVI4WG6C58OL7ET7l07jQLY=",
         "owner": "QuadraHQ",
         "repo": "Quadra",
-        "rev": "eaed0401a499612e187f643017726e57c006399e",
+        "rev": "6b661b47a17aa27c038952e4d0eb186cb81abf8b",
         "type": "github"
       },
       "original": {
@@ -367,7 +424,7 @@
         "lanzaboote": "lanzaboote",
         "nix-index-database": "nix-index-database",
         "nixcord": "nixcord",
-        "nixpkgs": "nixpkgs",
+        "nixpkgs": "nixpkgs_2",
         "preservation": "preservation",
         "quadra": "quadra"
       }

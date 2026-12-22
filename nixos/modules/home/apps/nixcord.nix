@@ -16,6 +16,7 @@ lib.mkIf osConfig.system.discord {
     # pluhins
     config.plugins.sunbird = {
       # ui
+      blur-nsfw.enable = true;
       bigger-stream-preview.enable = true;
       clear-urls.enable = true;
       copy-user-urls.enable = true;
@@ -27,18 +28,22 @@ lib.mkIf osConfig.system.discord {
       # context
       permissions-viewer.enable = true;
       platform-indicators.enable = true;
+      translate.enable = true;
       reviewdb.enable = true;
 
       # utils
       fakenitro.enable = true;
-      new-guild-settings.enable = true;
       silent-typing.enable = true;
       valid-user.enable = true;
+      view-icons.enable = true;
+      view-raw.enable = true;
+      message-logger.enable = true;
 
       # notifications
       relationship-notifier.enable = true;
 
       # cleanup
+      no-f1.enable = true;
       no-ads.enable = true;
       no-animations.enable = true;
       no-profile-themes.enable = true;

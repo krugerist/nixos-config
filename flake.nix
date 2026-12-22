@@ -33,7 +33,6 @@
     };
     kopuz = {
       url = "github:temidaradev/kopuz";
-      inputs.nixpkgs.follows = "nixpkgs";
     };
     quadra = {
       url = "github:QuadraHQ/Quadra";
