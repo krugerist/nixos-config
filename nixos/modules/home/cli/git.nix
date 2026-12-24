@@ -18,6 +18,12 @@ in {
       user.name = git.username;
       user.email = git.email;
       init.defaultBranch = git.branch;
+
+      # ssh everywhere
+      url = lib.listToAttrs (map (host: {
+        name = "ssh://git@${host}";
+        value.insteadOf = "https://${host}";
+      }) git.hosts);
     };
   };
 }

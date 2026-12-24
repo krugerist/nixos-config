@@ -90,6 +90,11 @@ in {
         description = "Starting branch for new repos";
       };
 
+      hosts = mkOption {
+        type = types.listOf types.str;
+        default = ["codeberg.org" "github.com" "gitlab.com"];
+        description = "Hosts rewritten to ssh";
+      };
     };
   };
 
