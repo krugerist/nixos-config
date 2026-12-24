@@ -11,8 +11,14 @@
       "net.ipv4.tcp_congestion_control" = "bbr";
       "net.core.default_qdisc" = "fq";
       "net.ipv4.tcp_fastopen" = 3;
+      "net.ipv4.tcp_mtu_probing" = 1;
 
-      # more tweaks eventually
+      # memory
+      "vm.swappiness" = 100;
+      "vm.page-cluster" = 0;
+      "vm.dirty_ratio" = 10;
+      "vm.dirty_background_ratio" = 5;
+      "vm.vfs_cache_pressure" = 50;
     };
 
     loader = {

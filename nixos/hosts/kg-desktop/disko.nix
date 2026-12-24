@@ -1,7 +1,7 @@
 {lib, ...}: let
   subvolume = mountpoint: {
     inherit mountpoint;
-    mountOptions = ["noatime" "compress=zstd" "discard=async"];
+    mountOptions = ["noatime" "compress=zstd:1"];
   };
 in {
   fileSystems."/nix".neededForBoot = true;
@@ -21,7 +21,7 @@ in {
             type = "filesystem";
             format = "vfat";
             mountpoint = "/boot";
-            mountOptions = ["umask=0077"];
+            mountOptions = ["umask=0077" "noatime"];
           };
         };
 

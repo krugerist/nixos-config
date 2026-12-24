@@ -5,7 +5,6 @@
 
   # intel inside
   hardware.graphics = {
-    enable = true;
     extraPackages = with pkgs; [
       intel-media-driver
       libvdpau-va-gl
@@ -19,8 +18,6 @@
 
   # 580 nvidia doesn't build on latest, so lts
   boot.kernelPackages = pkgs.linuxPackages_6_12;
-
-  boot.initrd.availableKernelModules = ["usb_storage"];
 
   boot.initrd.kernelModules = ["i915"];
   boot.kernelModules = ["kvm-intel"];

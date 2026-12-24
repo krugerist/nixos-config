@@ -1,3 +1,0 @@
-{
-  services.lact.enable = true;
-}
