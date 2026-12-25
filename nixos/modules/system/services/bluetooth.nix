@@ -12,7 +12,7 @@
 
       Policy = {
         AutoEnable = true;
-        ReconnectAttempts = 5;
+        ReconnectAttempts = 3;
       };
     };
   };

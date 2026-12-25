@@ -1,24 +1,14 @@
 {...}: {
-  services.keyd.keyboards.default = {
-    ids = ["*"];
+  services.keyd = {
+    enable = true;
 
-    settings = {
-      main = {
-        capslock = "overload(control, esc)";
-        rightalt = "layer(rightalt)";
-      };
+    keyboards.default = {
+      ids = ["*"];
 
-      rightalt = {
-        h = "left";
-        j = "down";
-        k = "up";
-        l = "right";
-
-        # home/end and page up/down
-        u = "pageup";
-        d = "pagedown";
-        i = "home";
-        o = "end";
+      settings = {
+        main = {
+          capslock = "noop";
+        };
       };
     };
   };
