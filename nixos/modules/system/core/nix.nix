@@ -11,10 +11,9 @@
         "@wheel"
       ];
 
-      abort-on-warn = true;
       auto-optimise-store = true;
 
-      # how much work at once and how many cores each gets
+      # limits
       max-jobs = "auto";
       cores = 2;
 
