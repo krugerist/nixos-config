@@ -3,6 +3,7 @@
 
   nix = {
     channel.enable = false;
+    optimise.automatic = true;
 
     settings = {
       experimental-features = [
@@ -15,6 +16,8 @@
         "https://nix-community.cachix.org"
         "https://kopuz.cachix.org"
       ];
+
+      auto-optimise-store = true;
 
       extra-trusted-public-keys = [
         "nyx-cache.chaotic.cx:dJxTrgMC3V3cFfyIiBQDQorG6k1LsqurH/srpMSq7qk="

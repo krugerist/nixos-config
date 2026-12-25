@@ -24,12 +24,6 @@ in {
         profile = profile "obs";
       };
 
-      steam = {
-        executable = lib.getExe pkgs.steam;
-        profile = profile "steam";
-        extraArgs = ["--ignore=private-etc"];
-      };
-
       prismlauncher = {
         executable = lib.getExe pkgs.prismlauncher;
         profile = profile "prismlauncher";

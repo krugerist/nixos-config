@@ -57,6 +57,7 @@ truncation_length = 3
 truncation_symbol = "…/"
 
 [directory.substitutions]
+# folders
 "Home" = " "
 "Desktop" = "󰇄 "
 "Documents" = "󰈙 "
@@ -64,6 +65,33 @@ truncation_symbol = "…/"
 "Music" = "󰝚 "
 "Pictures" = " "
 "Videos" = "󰨜 "
+
+# source
+".md" = " "
+"Dockerfile" = "󰡨 "
+"Makefile" = " "
+".gitignore" = " "
+".env" = " "
+
+# config
+".json" = " "
+".xml" = "󰗀 "
+".html" = " "
+".css" = " "
+".txt" = "󰈙 "
+".lock" = " "
+
+# archives
+".iso" = "󰗄 "
+".deb" = " "
+".rpm" = " "
+".appimage" = " "
+".zip" = " "
+".tar" = " "
+".gz" = " "
+".xz" = " "
+".zst" = " "
+".7z" = " "
 
 # -- git branch
 [git_branch]

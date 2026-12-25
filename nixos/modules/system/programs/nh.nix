@@ -6,7 +6,7 @@
     # garbage day
     clean = {
       enable = true;
-      extraArgs = "--optimise";
+      extraArgs = "--keep-since 7d --keep 3";
     };
   };
 }
