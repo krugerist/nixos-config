@@ -17,12 +17,6 @@
       max-jobs = "auto";
       cores = 2;
 
-      # cache
-      keep-outputs = true;
-      keep-derivations = true;
-      fallback = true;
-      connect-timeout = 5;
-
       extra-substituters = [
         "https://nyx-cache.chaotic.cx/"
         "https://nix-community.cachix.org"
