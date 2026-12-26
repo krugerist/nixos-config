@@ -1,16 +1,28 @@
 {stateVersion, ...}: {
   nix = {
     settings = {
-
       experimental-features = [
         "nix-command"
         "flakes"
       ];
 
+      abort-on-warn = true;
+      auto-optimise-store = true;
+
       trusted-users = [
         "root"
         "@wheel"
       ];
+
+      # limits
+      max-jobs = "auto";
+      cores = 2;
+
+      # cache
+      keep-outputs = true;
+      keep-derivations = true;
+      fallback = true;
+      connect-timeout = 5;
 
       extra-substituters = [
         "https://nyx-cache.chaotic.cx/"
@@ -23,20 +35,9 @@
       ];
     };
 
-    # channel
-    abort-on-warn = true;
-    auto-optimise-store = true;
+    # store
     optimise.automatic = true;
-
-    # limits
-    max-jobs = "auto";
-    cores = 2;
-
-    # cache
-    keep-outputs = true;
-    keep-derivations = true;
-    fallback = true;
-    connect-timeout = 5;
+    channel.enable = false;
   };
 
   nixpkgs.config = {
