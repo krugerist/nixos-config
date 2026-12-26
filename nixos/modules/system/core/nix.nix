@@ -20,9 +20,7 @@
 
       # cache
       keep-outputs = true;
-      keep-derivations = true;
       fallback = true;
-      connect-timeout = 5;
 
       extra-substituters = [
         "https://nyx-cache.chaotic.cx/"
