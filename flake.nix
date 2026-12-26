@@ -31,9 +31,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.home-manager.follows = "home-manager";
     };
-    kopuz = {
-      url = "github:temidaradev/kopuz";
-    };
     quadra = {
       url = "github:QuadraHQ/Quadra";
       inputs.nixpkgs.follows = "nixpkgs";

@@ -8,7 +8,7 @@ lib.mkIf osConfig.system.mpv {
   programs.mpv = {
     enable = true;
 
-    # wayland, no clutter
+    # wayland
     config = {
       vo = "gpu-next";
       gpu-context = "wayland";

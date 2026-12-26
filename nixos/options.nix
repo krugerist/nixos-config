@@ -54,7 +54,6 @@ in {
       # opt-in per host
       librewolf = mkToggle "LibreWolf";
       discord = mkToggle "Discord unfortunately";
-      kopuz = mkToggle "Music player with local and streaming sources";
       mpv = mkToggle "mpv, because it just works";
       obs = mkToggle "OBS Studio";
       gsr = mkToggle "GPU Screen Recorder";

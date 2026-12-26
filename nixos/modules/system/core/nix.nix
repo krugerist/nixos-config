@@ -1,6 +1,7 @@
 {stateVersion, ...}: {
   nix = {
     settings = {
+
       experimental-features = [
         "nix-command"
         "flakes"
@@ -11,27 +12,31 @@
         "@wheel"
       ];
 
-      auto-optimise-store = true;
-
-      # limits
-      max-jobs = "auto";
-      cores = 2;
-
       extra-substituters = [
         "https://nyx-cache.chaotic.cx/"
         "https://nix-community.cachix.org"
-        "https://kopuz.cachix.org"
       ];
 
       extra-trusted-public-keys = [
         "nyx-cache.chaotic.cx:dJxTrgMC3V3cFfyIiBQDQorG6k1LsqurH/srpMSq7qk="
         "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
-        "kopuz.cachix.org-1:J2X3AnAYhKTJW5S3aCLoA1ckonQXVNZMQvhZA0YAufw="
       ];
     };
 
-    channel.enable = false;
+    # channel
+    abort-on-warn = true;
+    auto-optimise-store = true;
     optimise.automatic = true;
+
+    # limits
+    max-jobs = "auto";
+    cores = 2;
+
+    # cache
+    keep-outputs = true;
+    keep-derivations = true;
+    fallback = true;
+    connect-timeout = 5;
   };
 
   nixpkgs.config = {
