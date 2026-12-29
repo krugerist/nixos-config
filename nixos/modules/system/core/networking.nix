@@ -1,18 +1,10 @@
 {
-  # no dhcp
-  networking.dhcpcd.enable = false;
   networking.nftables.enable = true;
 
   networking.networkmanager = {
     enable = true;
     wifi.macAddress = "random";
     dns = "systemd-resolved";
-
-    # router dns is a lie
-    connectionConfig = {
-      "ipv4.ignore-auto-dns" = true;
-      "ipv6.ignore-auto-dns" = true;
-    };
   };
 
   services.resolved = {
@@ -25,7 +17,7 @@
         "149.112.112.112#dns.quad9.net"
       ];
       DNSOverTLS = "yes";
-      DNSSEC = "allow-dnssec";
+      DNSSEC = "allow-downgrade";
       Domains = ["~."];
       FallbackDNS = [];
       LLMNR = "false";

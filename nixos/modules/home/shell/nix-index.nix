@@ -1,6 +1,3 @@
 {
-  programs.nix-index = {
-    enable = true;
-    enableNushellIntegration = true;
-  };
+  programs.nix-index.enable = true;
 }

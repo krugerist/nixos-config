@@ -3,8 +3,6 @@
     enable = true;
 
     settings = {
-      # shell
-      terminal.shell.program = "nu";
       selection.save_to_clipboard = true;
 
       # window

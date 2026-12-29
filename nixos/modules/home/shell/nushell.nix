@@ -5,26 +5,27 @@ in {
     enable = true;
     settings.show_banner = false;
 
-    extraConfig = ''
-      fastfetch
+    shellAliases = {
+      check = "nix flake check ${dotfiles}";
+      flake-update = "nix flake update --flake ${dotfiles}";
+      edit = "cd ${dotfiles}";
 
-      alias "check" = nix flake check ${dotfiles}
-      alias "update" = nix flake update --flake ${dotfiles}
-      alias "edit" = cd ${dotfiles}
+      home = "cd ~";
+      cleartrash = "gio trash --empty";
 
-      alias "home" = cd ~
-      alias "cleartrash" = gio trash --empty
+      ll = "ls -la";
+      la = "ls -a";
 
-      alias "ll" = ls -la
-      alias "la" = ls -a
+      restart = "sudo reboot";
+      off = "sudo poweroff";
 
-      alias "restart" = sudo reboot
-      alias "off" = sudo poweroff
+      rebuild = "nh os switch";
+      upgrade = "nh os switch --update";
+      rollback = "nh os rollback";
+      gens = "nh os info";
+      fclean = "nh clean all";
+    };
 
-      alias "rebuild" = nh os switch
-      alias "upgrade" = nh os switch --update
-      alias "rollback" = nh os rollback
-      alias "gens" = nh os info
-    '';
+    extraConfig = "fastfetch";
   };
 }
