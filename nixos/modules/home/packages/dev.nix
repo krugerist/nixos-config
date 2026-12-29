@@ -18,6 +18,7 @@
     godot-mono
 
     # tools
+    biome
     opencode
     android-tools
   ];

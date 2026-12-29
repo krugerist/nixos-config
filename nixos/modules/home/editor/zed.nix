@@ -12,6 +12,7 @@ in
       defaultEditor = true;
 
       extensions = [
+        "biome"
         "git-firefly"
         "nix"
         "lua"

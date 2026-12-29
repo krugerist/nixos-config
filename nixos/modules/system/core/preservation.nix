@@ -10,6 +10,7 @@
         "/etc/NetworkManager/system-connections"
         "/var/lib/bluetooth"
         "/var/lib/containers"
+        "/var/lib/flatpak"
         "/var/lib/libvirt"
         "/var/lib/nixos"
         "/var/lib/sbctl"

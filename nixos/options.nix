@@ -51,6 +51,24 @@ in {
         description = "Path to this flake";
       };
 
+      flatpaks = mkOption {
+        type = types.listOf (types.either types.str (types.attrsOf types.anything));
+        default = [];
+        example = lib.literalExpression ''["com.obsproject.Studio"]'';
+        description = "Flatpak apps installed for every user";
+      };
+
+      flatpakRemotes = mkOption {
+        type = types.listOf (types.attrsOf types.anything);
+        default = [
+          {
+            name = "flathub";
+            location = "https://dl.flathub.org/repo/flathub.flatpakrepo";
+          }
+        ];
+        description = "Flatpak remotes";
+      };
+
       # opt-in per host
       librewolf = mkToggle "LibreWolf";
       discord = mkToggle "Discord unfortunately";

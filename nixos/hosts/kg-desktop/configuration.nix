@@ -7,6 +7,8 @@
     timezone = "Europe/Vienna";
     dotfiles = "/home/kg/nixos-config";
 
+    flatpaks = ["moe.kopuz.kopuz"];
+
     librewolf = true;
     discord = true;
     mpv = true;

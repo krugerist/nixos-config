@@ -31,6 +31,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.home-manager.follows = "home-manager";
     };
+    nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
     quadra = {
       url = "github:QuadraHQ/Quadra";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -59,6 +60,7 @@
       lanzaboote.nixosModules.lanzaboote
       preservation.nixosModules.default
       home-manager.nixosModules.home-manager
+      nix-flatpak.nixosModules.nix-flatpak
     ];
 
     # home manager modules
