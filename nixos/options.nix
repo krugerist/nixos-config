@@ -1,8 +1,4 @@
-{
-  config,
-  lib,
-  ...
-}: let
+{lib, ...}: let
   inherit (lib) mkOption types;
 
   mkToggle = description:
@@ -23,26 +19,19 @@ in {
       admin = mkOption {
         type = types.listOf types.str;
         example = ["kg"];
-        description = "Users allowed to fuck up eveything";
-      };
-
-      allUsers = mkOption {
-        type = types.listOf types.str;
-        readOnly = true;
-        default = lib.unique (config.system.users ++ config.system.admin);
-        description = "@everyone";
+        description = "Users allowed to change everything";
       };
 
       locale = mkOption {
         type = types.str;
         example = "en_US.UTF-8";
-        description = "Language and Locales";
+        description = "Language and locales";
       };
 
       timezone = mkOption {
         type = types.str;
         example = "Europe/Vienna";
-        description = "Where the cock is ticking";
+        description = "Time zone";
       };
 
       dotfiles = mkOption {
@@ -65,13 +54,6 @@ in {
       obs = mkToggle "OBS Studio";
       gsr = mkToggle "GPU Screen Recorder";
       zed = mkToggle "Zeditor";
-
-      userPackages = mkOption {
-        type = types.functionTo (types.listOf types.package);
-        default = _: [];
-        example = lib.literalExpression "pkgs: [pkgs.xh]";
-        description = "Extra packages per user";
-      };
     };
 
     git = {
@@ -101,14 +83,5 @@ in {
         description = "Hosts rewritten to ssh";
       };
     };
-  };
-
-  config = {
-    assertions =
-      map (name: {
-        assertion = builtins.elem name config.system.users;
-        message = "system.admin contains `${name}', which is not listed in system.users.";
-      })
-      config.system.admin;
   };
 }

@@ -1,9 +1,8 @@
 {osConfig, ...}: let
   dotfiles = toString osConfig.system.dotfiles;
 in {
-  programs.nushell = {
+  programs.fish = {
     enable = true;
-    settings.show_banner = false;
 
     shellAliases = {
       check = "nix flake check ${dotfiles}";
@@ -26,6 +25,6 @@ in {
       gens = "nh os info";
     };
 
-    extraConfig = "fastfetch";
+    interactiveShellInit = "fastfetch";
   };
 }

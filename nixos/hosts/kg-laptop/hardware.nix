@@ -1,4 +1,6 @@
 {pkgs, ...}: {
+  disko.devices.disk.main.device = "/dev/disk/by-id/nvme-BC501_NVMe_SK_hynix_256GB_CD98N625513108P6K";
+
   hardware.cpu.intel.updateMicrocode = true;
 
   services.thermald.enable = true;

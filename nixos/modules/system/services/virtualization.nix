@@ -16,7 +16,6 @@
   };
 
   programs.virt-manager.enable = true;
-  systemd.services.libvirtd.wantedBy = lib.mkForce [];
 
   users.users = lib.genAttrs config.system.admin (_: {
     extraGroups = ["libvirtd"];

@@ -8,7 +8,6 @@ in {
 
   disko.devices.disk.main = {
     type = "disk";
-    device = lib.mkDefault "/dev/disk/by-id/nvme-BC501_NVMe_SK_hynix_256GB_CD98N625513108P6K";
 
     content = {
       type = "gpt";
@@ -43,13 +42,6 @@ in {
                 "/nix" = subvolume "/nix";
                 "/home" = subvolume "/home";
                 "/persist" = subvolume "/persist";
-                "/swap" = {
-                  mountpoint = "/.swapvol";
-                  swap.swapfile = {
-                    size = "8G";
-                    priority = 1;
-                  };
-                };
               };
             };
           };

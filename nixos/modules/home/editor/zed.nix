@@ -1,9 +1,4 @@
-{
-  config,
-  lib,
-  osConfig,
-  ...
-}: let
+{lib, osConfig, ...}: let
   zedSettings = builtins.fromJSON (builtins.readFile ../../../dots/config/zed/settings.json);
 in
   lib.mkIf osConfig.system.zed {
@@ -22,7 +17,7 @@ in
       userSettings =
         zedSettings
         // {
-          buffer_font_family = config.userTheme.monoFont;
+          buffer_font_family = "JetBrainsMono Nerd Font";
         };
     };
   }

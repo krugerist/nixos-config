@@ -1,10 +1,10 @@
-{config, ...}: {
+{
   programs.alacritty = {
     enable = true;
 
     settings = {
       # shell
-      terminal.shell.program = "nu";
+      terminal.shell.program = "fish";
       selection.save_to_clipboard = true;
 
       # window
@@ -24,7 +24,7 @@
 
       font = {
         size = 10.0;
-        normal.family = config.userTheme.monoFont;
+        normal.family = "JetBrainsMono Nerd Font";
       };
     };
   };
