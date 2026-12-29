@@ -56,7 +56,6 @@
       lanzaboote.nixosModules.lanzaboote
       preservation.nixosModules.default
       home-manager.nixosModules.home-manager
-      nix-flatpak.nixosModules.nix-flatpak
     ];
 
     # home manager modules
