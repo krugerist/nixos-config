@@ -1,6 +1,6 @@
 {
   lib,
-  osConfig,
+  system,
   ...
 }: let
   data = ../../../dots/config/librewolf;
@@ -10,7 +10,7 @@
   extensions = import (data + "/extensions.nix");
   search = import (data + "/search.nix");
 in
-  lib.mkIf osConfig.system.librewolf {
+  lib.mkIf system.librewolf {
     programs.librewolf = {
       enable = true;
 

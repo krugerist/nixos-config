@@ -1,10 +1,9 @@
 {
+  git,
   lib,
-  osConfig,
   ...
-}: let
-  git = osConfig.git;
-in {
+}:
+{
   programs.git = {
     enable = true;
 

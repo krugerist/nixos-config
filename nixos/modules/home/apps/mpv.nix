@@ -1,10 +1,10 @@
 {
   lib,
-  osConfig,
   pkgs,
+  system,
   ...
 }:
-lib.mkIf osConfig.system.mpv {
+lib.mkIf system.mpv {
   programs.mpv = {
     enable = true;
 

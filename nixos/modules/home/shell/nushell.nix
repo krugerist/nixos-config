@@ -1,5 +1,5 @@
-{osConfig, ...}: let
-  dotfiles = toString osConfig.system.dotfiles;
+{system, ...}: let
+  dotfiles = toString system.dotfiles;
 in {
   programs.nushell = {
     enable = true;

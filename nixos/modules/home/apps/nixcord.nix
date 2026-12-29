@@ -1,9 +1,9 @@
 {
   lib,
-  osConfig,
+  system,
   ...
 }:
-lib.mkIf osConfig.system.discord {
+lib.mkIf system.discord {
   programs.nixcord = {
     enable = true;
 
