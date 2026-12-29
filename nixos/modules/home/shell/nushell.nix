@@ -23,7 +23,6 @@ in {
       upgrade = "nh os switch --update";
       rollback = "nh os rollback";
       gens = "nh os info";
-      fclean = "nh clean all";
     };
 
     extraConfig = "fastfetch";
