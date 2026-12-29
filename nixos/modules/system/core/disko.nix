@@ -1,4 +1,4 @@
-{lib, ...}: let
+{ ... }: let
   subvolume = mountpoint: {
     inherit mountpoint;
     mountOptions = ["noatime" "compress=zstd:1"];

@@ -19,7 +19,6 @@
 
     # tools
     biome
-    opencode
     android-tools
   ];
 }

@@ -28,7 +28,7 @@
     "i915.enable_fbc=1"
   ];
 
-  # 930mx, may it rest in peace
+  # Geforce 930mx
   services.xserver.videoDrivers = ["nvidia"];
 
   hardware.nvidia = {
