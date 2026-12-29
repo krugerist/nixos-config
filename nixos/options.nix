@@ -58,17 +58,6 @@ in {
         description = "Flatpak apps installed for every user";
       };
 
-      flatpakRemotes = mkOption {
-        type = types.listOf (types.attrsOf types.anything);
-        default = [
-          {
-            name = "flathub";
-            location = "https://dl.flathub.org/repo/flathub.flatpakrepo";
-          }
-        ];
-        description = "Flatpak remotes";
-      };
-
       # opt-in per host
       librewolf = mkToggle "LibreWolf";
       discord = mkToggle "Discord unfortunately";
@@ -76,7 +65,6 @@ in {
       obs = mkToggle "OBS Studio";
       gsr = mkToggle "GPU Screen Recorder";
       zed = mkToggle "Zeditor";
-      quadra = mkToggle "Roblox, for MY KIDS ofc";
 
       userPackages = mkOption {
         type = types.functionTo (types.listOf types.package);

@@ -32,10 +32,6 @@
       inputs.home-manager.follows = "home-manager";
     };
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
-    quadra = {
-      url = "github:QuadraHQ/Quadra";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
 
     # packages
     chaotic = {

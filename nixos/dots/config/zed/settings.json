@@ -8,7 +8,8 @@
   "cli_default_open_behavior": "new_window",
   "telemetry": {
     "diagnostics": false,
-    "metrics": false
+    "metrics": false,
+    "anthropic_retention": false
   },
   "disable_ai": true,
   "autosave": "on_focus_change",

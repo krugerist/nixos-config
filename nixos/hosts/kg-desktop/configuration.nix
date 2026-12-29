@@ -7,7 +7,7 @@
     timezone = "Europe/Vienna";
     dotfiles = "/home/kg/nixos-config";
 
-    flatpaks = ["moe.kopuz.kopuz"];
+    flatpaks = ["moe.kopuz.kopuz" "org.quadrahq.Quadra"];
 
     librewolf = true;
     discord = true;
@@ -15,7 +15,6 @@
     obs = true;
     gsr = true;
     zed = true;
-    quadra = true;
   };
 
   git = {
