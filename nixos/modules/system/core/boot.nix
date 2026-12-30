@@ -21,11 +21,6 @@
       "vm.vfs_cache_pressure" = 50;
     };
 
-    loader = {
-      systemd-boot.enable = lib.mkForce false;
-      efi.canTouchEfiVariables = true;
-    };
-
     # secure boot
     lanzaboote = {
       enable = true;
@@ -50,6 +45,5 @@
     };
   };
 
-  security.tpm2.enable = true;
   environment.systemPackages = [pkgs.sbctl];
 }

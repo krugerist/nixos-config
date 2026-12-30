@@ -1,12 +1,6 @@
 {lib, ...}: let
   inherit (lib) mkOption types;
-
-  mkToggle = description:
-    mkOption {
-      type = types.bool;
-      default = false;
-      inherit description;
-    };
+  mkToggle = import ./lib/defaults.nix {inherit lib;};
 in {
   options = {
     system = {

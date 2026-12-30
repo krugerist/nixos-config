@@ -7,7 +7,6 @@
       ];
 
       abort-on-warn = true;
-      auto-optimise-store = true;
 
       trusted-users = [
         "root"
