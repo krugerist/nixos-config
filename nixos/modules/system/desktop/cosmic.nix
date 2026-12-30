@@ -7,7 +7,6 @@
     gnome.gcr-ssh-agent.enable = false;
   };
 
-  # stuff nobody uses
   environment.cosmic.excludePackages = with pkgs; [
     cosmic-store
     cosmic-edit

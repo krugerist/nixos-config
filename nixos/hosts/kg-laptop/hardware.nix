@@ -5,7 +5,6 @@
 
   services.thermald.enable = true;
 
-  # intel inside
   hardware.graphics = {
     extraPackages = with pkgs; [
       intel-media-driver
@@ -28,7 +27,6 @@
     "i915.enable_fbc=1"
   ];
 
-  # Geforce 930mx
   services.xserver.videoDrivers = ["nvidia"];
 
   hardware.nvidia = {

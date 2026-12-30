@@ -1,10 +1,8 @@
 {pkgs, ...}: {
   home.packages = with pkgs; [
-    # nix
     alejandra
     nixd
 
-    # languages
     clang-tools
     rust-analyzer
     clang
@@ -14,10 +12,8 @@
     clippy
     bun
 
-    # game
     godot-mono
 
-    # tools
     biome
     android-tools
   ];

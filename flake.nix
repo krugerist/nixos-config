@@ -4,7 +4,6 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
-    # core
     disko = {
       url = "github:nix-community/disko/latest";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -16,12 +15,11 @@
 
     preservation.url = "github:nix-community/preservation";
 
-    # user
     home-manager = {
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    # apps
+
     nix-index-database = {
       url = "github:nix-community/nix-index-database";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -33,7 +31,6 @@
     };
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
 
-    # packages
     chaotic = {
       url = "github:chaotic-cx/nyx/nyxpkgs-unstable";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -49,7 +46,6 @@
       lib.filterAttrs (_: type: type == "directory") (builtins.readDir ./nixos/hosts)
     );
 
-    # nixos modules
     nixosModules = with inputs; [
       chaotic.nixosModules.nyx-overlay
       disko.nixosModules.disko
@@ -59,7 +55,6 @@
       nix-flatpak.nixosModules.nix-flatpak
     ];
 
-    # home manager modules
     homeManagerModules = with inputs; [
       nix-index-database.homeModules.default
       nixcord.homeModules.nixcord

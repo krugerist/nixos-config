@@ -20,7 +20,6 @@ in
         settings = prefs;
       };
 
-      # policies
       policies = {
         Bookmarks = bookmarks;
         ExtensionSettings = extensions;

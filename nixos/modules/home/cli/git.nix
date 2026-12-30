@@ -18,7 +18,7 @@
       user.email = git.email;
       init.defaultBranch = git.branch;
 
-      # ssh everywhere
+      # rewrite https to ssh
       url = lib.listToAttrs (map (host: {
         name = "ssh://git@${host}";
         value.insteadOf = "https://${host}";

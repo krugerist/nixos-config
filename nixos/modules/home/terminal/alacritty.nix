@@ -5,7 +5,6 @@
     settings = {
       selection.save_to_clipboard = true;
 
-      # window
       window = {
         opacity = 0.90;
         dimensions = {

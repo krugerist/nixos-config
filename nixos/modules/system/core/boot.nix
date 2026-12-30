@@ -7,13 +7,11 @@
     kernelPackages = lib.mkDefault pkgs.linuxPackages_latest;
     kernelModules = ["tcp_bbr"];
     kernel.sysctl = {
-      # internet stuff
       "net.ipv4.tcp_congestion_control" = "bbr";
       "net.core.default_qdisc" = "fq";
       "net.ipv4.tcp_fastopen" = 3;
       "net.ipv4.tcp_mtu_probing" = 1;
 
-      # memory
       "vm.swappiness" = 100;
       "vm.page-cluster" = 0;
       "vm.dirty_ratio" = 10;
@@ -21,7 +19,6 @@
       "vm.vfs_cache_pressure" = 50;
     };
 
-    # secure boot
     lanzaboote = {
       enable = true;
       pkiBundle = "/var/lib/sbctl";
@@ -33,7 +30,6 @@
         allowBrickingMyMachine = true;
       };
 
-      # measured boot
       measuredBoot = {
         enable = true;
         pcrs = [

@@ -1,50 +1,43 @@
 {lib, ...}: let
   inherit (lib) mkOption types;
-  mkToggle = import ./lib/defaults.nix {inherit lib;};
+  mkToggle = import ./lib/default.nix {inherit lib;};
 in {
   options = {
     system = {
       users = mkOption {
         type = types.listOf types.str;
-        example = ["kg"];
-        description = "The people who live here";
+        description = "Users to create";
       };
 
       admin = mkOption {
         type = types.listOf types.str;
-        example = ["kg"];
-        description = "Users allowed to change everything";
+        description = "Users in wheel";
       };
 
       locale = mkOption {
         type = types.str;
-        example = "en_US.UTF-8";
-        description = "Language and locales";
+        description = "Default locale";
       };
 
       timezone = mkOption {
         type = types.str;
-        example = "Europe/Vienna";
         description = "Time zone";
       };
 
       dotfiles = mkOption {
         type = types.str;
-        example = "/home/kg/nixos-config";
         description = "Path to this flake";
       };
 
       flatpaks = mkOption {
         type = types.listOf (types.either types.str (types.attrsOf types.anything));
         default = [];
-        example = lib.literalExpression ''["com.obsproject.Studio"]'';
-        description = "Flatpak apps installed for every user";
+        description = "Flatpaks installed for every user";
       };
 
-      # opt-in per host
       librewolf = mkToggle "LibreWolf";
-      discord = mkToggle "Discord unfortunately";
-      mpv = mkToggle "mpv, because it just works";
+      discord = mkToggle "Discord";
+      mpv = mkToggle "mpv";
       obs = mkToggle "OBS Studio";
       gsr = mkToggle "GPU Screen Recorder";
       zed = mkToggle "Zeditor";
@@ -53,28 +46,28 @@ in {
     git = {
       username = mkOption {
         type = types.str;
-        description = "Name on the commits";
+        description = "Git author name";
       };
 
       email = mkOption {
         type = types.str;
-        description = "Email on the commits";
+        description = "Git author email";
       };
 
       key = mkOption {
         type = types.str;
-        description = "SSH key for signing, empty disables it";
+        description = "SSH signing key, empty disables signing";
       };
 
       branch = mkOption {
         type = types.str;
-        description = "Starting branch for new repos";
+        description = "Initial branch for new repos";
       };
 
       hosts = mkOption {
         type = types.listOf types.str;
         default = ["codeberg.org" "github.com" "gitlab.com"];
-        description = "Hosts rewritten to ssh";
+        description = "Hosts rewritten to SSH";
       };
     };
   };

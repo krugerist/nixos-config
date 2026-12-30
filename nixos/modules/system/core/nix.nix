@@ -13,11 +13,9 @@
         "@wheel"
       ];
 
-      # limits
       max-jobs = "auto";
       cores = 2;
 
-      # cache
       keep-outputs = true;
       fallback = true;
 
@@ -32,7 +30,6 @@
       ];
     };
 
-    # store
     optimise.automatic = true;
     channel.enable = false;
   };

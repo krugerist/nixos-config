@@ -11,7 +11,7 @@
       RECORDINGS = "$HOME/Videos/Recordings";
     };
 
-    # bloat
+    # disable unused dirs
     publicShare = null;
     templates = null;
   };
