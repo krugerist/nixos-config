@@ -13,8 +13,7 @@ in {
       home = "cd ~";
       cleartrash = "gio trash --empty";
 
-      ll = "ls -la";
-      la = "ls -a";
+      cat = "bat --paging=never";
 
       restart = "sudo reboot";
       off = "sudo poweroff";

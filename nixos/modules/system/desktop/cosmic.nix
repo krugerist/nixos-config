@@ -1,8 +1,6 @@
 {pkgs, ...}: {
   services = {
-    displayManager.cosmic-greeter.enable = true;
     desktopManager.cosmic.enable = true;
-
     # rbw has its own ssh agent
     gnome.gcr-ssh-agent.enable = false;
   };
