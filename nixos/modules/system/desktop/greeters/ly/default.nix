@@ -6,7 +6,6 @@
       animation = "doom";
       clock = "%H:%M";
       bigclock = "en";
-      numlock = true;
       ly_log = "/dev/null";
     };
   };
