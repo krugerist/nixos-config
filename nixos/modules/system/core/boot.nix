@@ -35,7 +35,6 @@
         enable = true;
         pcrs = [
           0
-          4
           7
         ];
       };
