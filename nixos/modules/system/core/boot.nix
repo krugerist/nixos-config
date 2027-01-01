@@ -4,15 +4,17 @@
   ...
 }: {
   boot = {
-    kernelPackages = lib.mkDefault pkgs.linuxPackages_latest;
+    kernelPackages = lib.mkDefault pkgs.linuxPackages_7_3;
     kernelModules = ["tcp_bbr"];
     kernel.sysctl = {
+      # network
       "net.core.default_qdisc" = "fq";
       "net.ipv4.tcp_congestion_control" = "bbr";
       "net.ipv4.tcp_fastopen" = 3;
       "net.ipv4.tcp_mtu_probing" = 1;
       "net.ipv6.conf.all.forwarding" = 1;
 
+      # memory
       "vm.swappiness" = 100;
       "vm.page-cluster" = 0;
       "vm.dirty_ratio" = 10;
